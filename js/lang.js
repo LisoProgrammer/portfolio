@@ -45,9 +45,9 @@ async function loadLanguage(lang) {
 }
 function download_cv(){
   if(localStorage.lang == "en"){
-    window.open("assets/cv/en/CVLISANDRO_ZAPATA.pdf", "_blank");
+    window.open("assets/cv/en/CVLISANDRO_ZAPATA_2026.pdf", "_blank");
   }else{
-    window.open("assets/cv/es/CVLISANDRO_ZAPATA.pdf", "_blank");
+    window.open("assets/cv/es/CVLISANDRO_ZAPATA_2026.pdf", "_blank");
   }
 }
 function type() {
