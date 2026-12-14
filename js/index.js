@@ -20,9 +20,9 @@ function an(entries, observer) {
     const relacionados = document.querySelectorAll("." + id);
 
     if (entry.isIntersecting) {
-      relacionados.forEach((el) => el.classList.add("spc-a-focuss"));
+      relacionados.forEach((el) => el.classList.add("a-sp_hover"));
     } else {
-      relacionados.forEach((el) => el.classList.remove("spc-a-focuss"));
+      relacionados.forEach((el) => el.classList.remove("a-sp_hover"));
     }
   });
 }
@@ -130,29 +130,39 @@ let num_int = 3;
         error: function() {}
     }*/
 //EL menu se abre cambiando de estado: 1; asignando las clases correspondientes.
+function openMenu() {
+  stat = 1;
+  menu.className = "menu opened";
+  subMe.className = "c-menu opened";
+  subMe.style.transition = "all 0.3s";
+  btn_m.setAttribute("aria-expanded", "true");
+  //Bloquea el scroll de la página mientras el menú está abierto
+  document.body.style.overflow = "hidden";
+}
+function closeMenu() {
+  stat = 0;
+  menu.className = "menu closed";
+  subMe.className = "c-menu closed";
+  subMe.style.transition = "all 0.3s";
+  btn_m.setAttribute("aria-expanded", "false");
+  document.body.style.overflow = "";
+}
 btn_m.addEventListener("click", function () {
   if (stat == 0) {
-    //menú abierto
-    stat = 1;
-    /*menu.style.right = "0"
-            subMe.style.right = "0"*/
-    menu.className = "menu opened";
-    subMe.className = "c-menu opened";
-    subMe.style.transition = "all 0.3s";
+    openMenu();
   }
 });
 //cuando se detecta que se dió click al menu objeto, el menú objeto cambia de estado: 0.
 document.addEventListener("click", function (e) {
   let em = e.target;
   if (em.id == "menu" || em.id == "btn-c" || em.id == "img-close") {
-    stat = 0;
-    menu.className = "menu closed";
-    subMe.className = "c-menu closed";
-    subMe.style.transition = "all 0.3s";
-
-    //console.log(em);
-    /*menu.style.right = "-100%"
-        subMe.style.right = "-100%"*/
+    closeMenu();
+  }
+});
+//Cerrar el menú con la tecla Escape
+document.addEventListener("keydown", function (e) {
+  if (e.key === "Escape" && stat == 1) {
+    closeMenu();
   }
 });
 
@@ -163,10 +173,7 @@ let day = f.getDay();
 const element_a = document.getElementsByClassName("a-sp");
 for (let m = 0; m < element_a.length; m++) {
   element_a[m].addEventListener("click", () => {
-    stat = 0;
-    menu.className = "menu closed";
-    subMe.className = "c-menu closed";
-    subMe.style.transition = "all 0.3s";
+    closeMenu();
   });
 }
 
@@ -431,14 +438,14 @@ function insertAction(id, link) {
 }
 
 let links_cards = [
-  "",
+  "https://github.com/ISCOUTB/check_u",
   "https://www.linkedin.com/in/lisandro-zapata-paternina-dev/details/projects/",
   "https://github.com/LisoProgrammer/minibanner_front",
   "https://github.com/ISCOUTB/AS_dashboard_learning_styles",
   "assets/mathApp",
   "assets/dadoo",
 ];
-for (let m = 1; m < 6; m++) {
+for (let m = 0; m < 6; m++) {
   insertAction("#pro" + m, links_cards[m]);
 }
 document.addEventListener("DOMContentLoaded", () => {
