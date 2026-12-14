@@ -4,11 +4,11 @@
 <head>
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="css/index.css">
     <meta name="description"
         content="Portafolio de Lisandro Zapata, desarrollador web y estudiante de Ingeniería de Sistemas. Conoce mis proyectos, habilidades en tecnologías modernas y enfoque creativo en soluciones digitales.">
-    <link rel="shortcut icon" href="assets/brand_white(2).png">
+    <link rel="shortcut icon" href="assets/favicon.ico" type="image/x-icon">
     <title data-i18n="title">Lisandro Zapata | Portafolio</title>
 </head>
 
@@ -27,11 +27,11 @@
     <header>
         <nav>
             <section class="m">
-                <img src="assets/brand(2).png" alt="Marca_Lisandro_Zapata" width="40vw" id="ic">
+                <img src="assets/LISO.png" alt="Marca_Lisandro_Zapata" width="80px" id="ic">
             </section>
             <section class="flex c_c">
                 <div class="flex center">
-                    <img src="assets/lang.png" class="sp-icon">
+                    <img src="assets/lang.svg" class="sp-icon">
                     <select name="" id="langSelector" value="es" style="outline: none;">
                         <option value="es">Español (es)</option>
                         <option value="en">English (en)</option>
@@ -39,7 +39,7 @@
                 </div>
 
                 <div class="cab">
-                    <button id="btn_m" class="btn-5"><img src="assets/m.svg" alt="menu" width="20px"></button>
+                    <button id="btn_m" class="btn-5" aria-label="Abrir menú" aria-expanded="false" aria-controls="sub-menu"><img src="assets/m.svg" alt="menu" width="20px"></button>
                 </div>
                 <div class="ab">
                     <a href="#t1" class="a-sp t1" data-i18n="sobre_mi">Sobre mí</a>
@@ -152,14 +152,6 @@
                     <img src="assets/js.png" alt="JS" srcset="" width="100vw"><br>
                     <h2>JavaScript</h2>
                 </div>
-                <div class="element tc flex column center" id="tc4">
-                    <img src="assets/bstp.png" alt="Bootstrap" srcset="" width="100vw"><br>
-                    <h2>Bootstrap</h2>
-                </div>
-                <div class="element tc flex column center" id="tc5">
-                    <img src="assets/angular.png" alt="Angular" srcset="" width="100vw"><br>
-                    <h2>Angular</h2>
-                </div>
                 <div class="element tc flex column center" id="tc6">
                     <img src="assets/ts.png" alt="TypeScript" srcset="" width="100vw"><br>
                     <h2>TypeScript</h2>
@@ -169,8 +161,36 @@
                     <h2>PHP</h2>
                 </div>
                 <div class="element tc flex column center" id="tc8">
+                    <img src="assets/py.png" alt="Python" srcset="" width="160vw"><br>
+                    <h2>Python</h2>
+                </div>
+                <div class="element tc flex column center" id="tc9">
+                    <img src="assets/c++.webp" alt="C++" srcset="" width="160vw"><br>
+                    <h2>C++</h2>
+                </div>    
+                <div class="element tc flex column center" id="tc4">
+                    <img src="assets/bstp.png" alt="Bootstrap" srcset="" width="100vw"><br>
+                    <h2>Bootstrap</h2>
+                </div>
+                <div class="element tc flex column center" id="tc5">
+                    <img src="assets/angular.png" alt="Angular" srcset="" width="100vw"><br>
+                    <h2>Angular</h2>
+                </div>
+                <div class="element tc flex column center" id="tc6">
+                    <img src="assets/nextjs.png" alt="NestJS" srcset="" width="100vw"><br>
+                    <h2>Next.js</h2>
+                </div>
+                <div class="element tc flex column center" id="tc6">
+                    <img src="assets/NestJS.svg" alt="NestJS" srcset="" width="100vw"><br>
+                    <h2>NestJS</h2>
+                </div>
+                <div class="element tc flex column center" id="tc8">
                     <img src="assets/mysql.png" alt="MYSQL" srcset="" width="110vw"><br>
                     <h2>MYSQL</h2>
+                </div>
+                <div class="element tc flex column center" id="tc9">
+                    <img src="assets/postgresql.webp" alt="PostgreSQL" srcset="" width="110vw"><br>
+                    <h2>PostgreSQL</h2>
                 </div>
             </div>
         </div>
@@ -182,6 +202,44 @@
             </div>
 
             <div class="content-cards">
+                <div class="card">
+                    <div class="img_card">
+                        <button class="btn-control left">
+                            <img src="assets/left.png" alt="">
+                        </button>
+                        <img src="assets/Captura-1.PNG" alt="" class="active">
+                        <img src="assets/Captura-2.PNG" alt="">
+                        <img src="assets/Captura-3.PNG" alt="">
+                        <img src="assets/Captura-4.PNG" alt="" srcset="">
+                        <img src="assets/Captura-5.PNG" alt="">
+                        <button class="btn-control right">
+                            <img src="assets/right.png" alt="">
+                        </button>
+                        <div class="bar-slider"></div>
+                    </div>
+                    <div>
+                        <h3 data-i18n="pro0name">CheckU - Preinscripción Automatizada para solicitudes de graduación</h3>
+                        <p data-i18n="pro0des">Sistema basado en la web para la validación preliminar de solicitudes de graduación universitaria, automatizando el procesamiento de documentos, la extracción de información y las verificaciones de coherencia.</p>
+                        <div class="tech_icons">
+                            <span class="icon" data-tooltip="HTML">
+                                <img src="assets/html.png" alt="HTML">
+                            </span>
+                            <span class="icon" data-tooltip="CSS">
+                                <img src="assets/css.png" alt="CSS">
+                            </span>
+                            <span class="icon" data-tooltip="Next.js">
+                                <img src="assets/nextjs.png" alt="Next.js">
+                            </span>
+                            <span class="icon" data-tooltip="NestJS">
+                                <img src="assets/NestJS.svg" alt="NestJS">
+                            </span>
+                            <span class="icon" data-tooltip="PostgreSQL">
+                                <img src="assets/postgresql.webp" alt="PostgreSQL">
+                            </span>
+                        </div>
+                        <button class="btn-1 btn-action" id="pro0" data-i18n="gtogit">Go to Github</button>
+                    </div>
+                </div>
                 <div class="card">
                     <div class="img_card">
                         <button class="btn-control left">
@@ -453,7 +511,7 @@
             </div>
     </main>
     <footer>
-        <img src="assets/brand_white(2).png" alt="" width="30vw">
+        <img src="assets/LISO_white.png" alt="" width="80vw">
 
         <div class="flex center margin-top-10px flex-column">
             <div class="flex center">
@@ -482,13 +540,13 @@
         <div class="c-menu closed" id="sub-menu">
             <div class="sub-h">
                 <div class="m">
-                    <img src="assets/brand(2).png" alt="Brand" width="40vw" id="ic">
+                    <img src="assets/favicon.ico" alt="Brand" width="40vw" id="ic">
                 </div>
                 <div class="flex">
                     <div class="flex center">
                         <b>Lisandro Zapata</b>
                     </div>
-                    <button class="btn-2" id="btn-c">
+                    <button class="btn-2" id="btn-c" aria-label="Cerrar menú">
                         <img src="assets/close.png" width="25px" id="img-close">
                     </button>
                 </div>
