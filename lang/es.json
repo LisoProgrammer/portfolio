@@ -18,6 +18,8 @@
   "mis_hab_h": "Mis habilidades",
   "tech_h": "Las Tecnologías",
   "mhtext1": "Me especializo en el desarrollo de software, enfocado en construir soluciones funcionales, eficientes y orientadas al usuario. Disfruto trabajar en equipo, comunicar ideas con claridad y aprender de cada experiencia compartida. Valoro la colaboración, el compromiso y la capacidad de adaptación frente a nuevos desafíos tecnológicos. Trabajo con diversas herramientas y tecnologías que me permiten desarrollar productos web modernos y escalables.",
+  "pro0name": "CheckU - Preinscripción Automatizada para solicitudes de graduación",
+  "pro0des": "Sistema basado en la web para la validación preliminar de solicitudes de graduación universitaria, automatizando el procesamiento de documentos, la extracción de información y las verificaciones de coherencia.",
   "pro1name": "MenuDirecto",
   "pro1des": "Un sistema software robusto y funcional para restaurantes, diseñado en torno a la operatividad de cinco roles de usuario: Cliente no registrado, Cliente regular, Mesero, Cajero, Jefe de cocina y Administrador.",
   "pro2name": "Minibanner",

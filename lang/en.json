@@ -18,6 +18,8 @@
   "mis_hab_h": "My Skills",
   "tech_h": "Technologies",
   "mhtext1": "I specialize in software development, focused on building functional, efficient, and user-centered solutions. I enjoy working in teams, communicating ideas clearly, and learning from every shared experience. I value collaboration, commitment, and adaptability in the face of new technological challenges. I work with various tools and technologies that allow me to develop modern, scalable web products.",
+  "pro0name": "CheckU - Automated Graduation Application",
+  "pro0des": "A web-based system for preliminary validation of university graduation applications, automating document processing, information extraction, and consistency checks.",
   "pro1name": "MenuDirecto",
   "pro1des": "A robust and functional software system for restaurants, designed around the operation of five user roles: Unregistered Client, Regular Client, Waiter, Cashier, Head Chef, and Administrator.",
   "pro2name": "Minibanner",
